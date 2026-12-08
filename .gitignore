@@ -1,0 +1,7 @@
+__pycache__/
+*.o
+*.pyc
+.DS_Store
+*.wav
+*.priv
+*.pub
